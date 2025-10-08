@@ -1,0 +1,34 @@
+// Custom theme variables
+$primary: #6f42c1;
+$success: #28a745;
+$warning: #ffc107;
+$info: #17a2b8;
+
+// Custom components
+.dashboard-card {
+  transition: transform 0.2s ease-in-out;
+  
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+}
+
+.stats-icon {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .stats-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+}

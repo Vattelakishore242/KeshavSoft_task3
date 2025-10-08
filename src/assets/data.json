@@ -1,0 +1,129 @@
+{
+  "user": {
+    "name": "Sarah Chen",
+    "role": "Product Manager",
+  "avatar": "./assets/static/images/faces/2.jpg",
+    "company": "TechCorp Inc."
+  },
+  "dashboard": {
+    "metrics": [
+      {
+        "id": "revenue",
+        "title": "Total Revenue",
+        "value": "$2,847,392",
+        "change": "+23.5%",
+        "changeType": "increase",
+        "icon": "💰",
+        "gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+        "description": "vs last month"
+      },
+      {
+        "id": "users",
+        "title": "Active Users",
+        "value": "184,291",
+        "change": "+12.8%",
+        "changeType": "increase",
+        "icon": "👥",
+        "gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+        "description": "vs last month"
+      },
+      {
+        "id": "conversion",
+        "title": "Conversion Rate",
+        "value": "24.7%",
+        "change": "+4.2%",
+        "changeType": "increase",
+        "icon": "📈",
+        "gradient": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
+        "description": "vs last month"
+      },
+      {
+        "id": "satisfaction",
+        "title": "Customer Satisfaction",
+        "value": "98.2%",
+        "change": "+1.1%",
+        "changeType": "increase",
+        "icon": "⭐",
+        "gradient": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
+        "description": "vs last month"
+      }
+    ],
+    "recentActivity": [
+      {
+        "id": 1,
+        "user": "Alex Rodriguez",
+        "action": "completed purchase",
+        "item": "Pro Plan Subscription",
+        "amount": "$299",
+        "time": "2 minutes ago",
+  "avatar": "./assets/static/images/faces/1.jpg",
+        "type": "purchase"
+      },
+      {
+        "id": 2,
+        "user": "Emma Thompson",
+        "action": "joined team",
+        "item": "Marketing Department",
+        "time": "15 minutes ago",
+  "avatar": "./assets/static/images/faces/4.jpg",
+        "type": "user"
+      },
+      {
+        "id": 3,
+        "user": "Michael Chang",
+        "action": "uploaded file",
+        "item": "Q4_Report_Final.pdf",
+        "time": "1 hour ago",
+  "avatar": "./assets/static/images/faces/3.jpg",
+        "type": "file"
+      },
+      {
+        "id": 4,
+        "user": "Sofia Garcia",
+        "action": "created project",
+        "item": "Mobile App Redesign",
+        "time": "3 hours ago",
+  "avatar": "./assets/static/images/faces/5.jpg",
+        "type": "project"
+      }
+    ],
+    "topProducts": [
+      {
+        "name": "Premium Dashboard Pro",
+        "sales": 1247,
+        "revenue": "$124,700",
+        "growth": "+18%",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=150"
+      },
+      {
+        "name": "Analytics Suite",
+        "sales": 892,
+        "revenue": "$89,200",
+        "growth": "+12%",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=150"
+      },
+      {
+        "name": "Mobile App Builder",
+        "sales": 634,
+        "revenue": "$63,400",
+        "growth": "+8%",
+        "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=150"
+      }
+    ],
+    "salesChart": {
+      "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+      "datasets": [
+        {
+          "label": "Revenue",
+          "data": [65000, 78000, 85000, 92000, 88000, 95000, 102000, 115000, 108000, 125000, 135000, 142000],
+          "color": "#667eea"
+        },
+        {
+          "label": "Profit",
+          "data": [25000, 32000, 38000, 42000, 39000, 45000, 52000, 58000, 54000, 62000, 68000, 72000],
+          "color": "#f093fb"
+        }
+      ]
+    }
+  }
+}
